@@ -1,0 +1,21 @@
+Taller:
+1. En el retorno se esta mostrando mal la información al usar mal el tipo de dato en la función
+
+2. Mostraria una lista vacia al no tener producto para mapear no recorre ninguna posición y no muestra nada
+
+3. No se esta declarando el tipo de consulta y el p no se inicializa
+
+4. 
+a. Este es un componente de react que lo que hace es que se usa para renerizar los archivos en el lado de la web, es decir los archivos que entran en contacto con los clientes o usuarios
+
+b. El archivo layout se usa para dar estructura global a todas las sub carpetas que se encuentren en a su mismo nivel 
+
+c. Este se define con una carpeta entre corchetes [] que lo que hace es que guarda el contendio en esa sección de la ruta para trabajarla
+
+d. Comúnmente se suele usar el Zod o Hook Form
+
+e. Zodresolver como se dijo anteriormente se usa para validaciones  
+
+f. Con el uso principal de middlefware
+
+g. HOC o Higher Order Component sirve para reutilizar componentes
